@@ -1,4 +1,3 @@
-import React from 'react';
 import { Calendar, MapPin, Users, Laptop, CreditCard, AlertTriangle, ShieldCheck } from 'lucide-react';
 
 function App() {
