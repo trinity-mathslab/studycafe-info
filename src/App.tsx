@@ -86,9 +86,8 @@ function App() {
             <dl className="grid grid-cols-1 gap-x-4 gap-y-6 sm:grid-cols-2">
               <div className="sm:col-span-1">
                 <dt className="text-sm font-medium text-slate-500">신규 회원 입회비</dt>
-                <dd className="mt-1 text-sm text-slate-900">
-                  <span className="line-through text-slate-400">100,000원</span> <span className="font-semibold text-emerald-600">50,000원</span>
-                  <div className="text-xs text-slate-500 mt-0.5">(한시적 할인 적용)</div>
+                <dd className="mt-1 text-sm text-slate-900 font-semibold text-slate-800">
+                  100,000원
                 </dd>
               </div>
               <div className="sm:col-span-1">
